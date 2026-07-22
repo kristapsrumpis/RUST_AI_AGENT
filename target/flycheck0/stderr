@@ -1,5 +1,5 @@
-   0.055767400s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: false }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\main.rs", Edition2024) }
-   0.055805900s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-1cb68fdc547b1a43\bin-rust_webserver`
+   0.083621200s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\lib.rs", Edition2024) }
+   0.083674400s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-58207227d9d83bd4\lib-rust_webserver`
 
 Caused by:
     The system cannot find the file specified. (os error 2)
@@ -27,8 +27,66 @@ Stack backtrace:
   19: git_midx_writer_new
   20: BaseThreadInitThunk
   21: RtlUserThreadStart
-   0.063267900s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: true }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\main.rs", Edition2024) }
-   0.063285500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-eed59dd488f14416\test-bin-rust_webserver`
+   0.104279500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\lib.rs", Edition2024) }
+   0.104306900s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-858e1aee2ecdd140\test-lib-rust_webserver`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_odb_object_id
+   6: git_odb_object_id
+   7: git_odb_object_id
+   8: git_odb_object_id
+   9: git_odb_object_id
+  10: git_odb_object_id
+  11: <unknown>
+  12: <unknown>
+  13: git_odb_object_id
+  14: git_odb_object_id
+  15: git_odb_object_id
+  16: git_odb_object_data
+  17: git_odb_object_id
+  18: git_midx_writer_new
+  19: git_midx_writer_new
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.104869500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: false }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\main.rs", Edition2024) }
+   0.104881000s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-3c8141c7338c3ba2\bin-rust_webserver`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_odb_object_data
+   1: git_odb_object_data
+   2: git_filter_source_path
+   3: git_filter_source_path
+   4: git_filter_source_path
+   5: git_odb_object_id
+   6: git_odb_object_id
+   7: git_odb_object_id
+   8: git_odb_object_id
+   9: git_odb_object_id
+  10: git_odb_object_id
+  11: <unknown>
+  12: <unknown>
+  13: git_odb_object_id
+  14: git_odb_object_id
+  15: git_odb_object_id
+  16: git_odb_object_data
+  17: git_odb_object_id
+  18: git_midx_writer_new
+  19: git_midx_writer_new
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.105172800s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)/Check { test: true }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\src\\main.rs", Edition2024) }
+   0.105199200s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\.fingerprint\rust_webserver-d2b876e6eb24827c\test-bin-rust_webserver`
 
 Caused by:
     The system cannot find the file specified. (os error 2)
@@ -57,4 +115,4 @@ Stack backtrace:
   20: BaseThreadInitThunk
   21: RtlUserThreadStart
     Checking rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\rust_test_webserver)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.31s

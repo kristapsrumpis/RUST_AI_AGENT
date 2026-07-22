@@ -1,0 +1,14 @@
+C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\deps\serde-1f7979a8b2af308a.d: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\build\serde-4e29cff763509a03\out/private.rs
+
+C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\deps\libserde-1f7979a8b2af308a.rlib: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\build\serde-4e29cff763509a03\out/private.rs
+
+C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\deps\libserde-1f7979a8b2af308a.rmeta: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\build\serde-4e29cff763509a03\out/private.rs
+
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\build\serde-4e29cff763509a03\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\krist\\Desktop\\Rust\\rust_test_webserver\\target\\debug\\build\\serde-4e29cff763509a03\\out

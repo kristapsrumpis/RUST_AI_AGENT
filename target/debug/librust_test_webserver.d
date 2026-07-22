@@ -1,1 +1,0 @@
-C:\Users\krist\Desktop\Rust\rust_test_webserver\target\debug\librust_test_webserver.rlib: C:\Users\krist\Desktop\Rust\rust_test_webserver\src\config.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\src\lib.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\src\routes\index.rs C:\Users\krist\Desktop\Rust\rust_test_webserver\src\routes\mod.rs
