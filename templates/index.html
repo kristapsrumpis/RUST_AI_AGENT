@@ -1,10 +1,21 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>{{ title }}</title>
-    <link rel="stylesheet" href="/static/css/style.css">
-</head>
-<body>
-    <h1>{{ message }}</h1>
-</body>
-</html>
+{% include "_header.html" %}
+
+<div class="container mt-4 p-4">
+       <div class="row text-center">
+           <h1>{{ title }}</h1>
+       </div>
+       <div class="row p-4 border rounded shadow">
+           <!-- Input form runs on js script  -->
+           <div class="mb-3">
+               <label for="userInput" class="form-label">User Input Promt</label>
+               <textarea class="form-control" id="userInput" rows="3"></textarea>
+           </div>
+           <button id="userInputSubmitBtn" type="button" class="btn btn-secondary col-2 ms-3">Submit</button>
+       </div>
+       <div class="row mt-4 p-4 border rounded shadow">
+           <!-- Response will be put in this block -->
+           <div id="resp"></div>
+       </div>
+   </div>
+
+{% include "_footer.html" %}

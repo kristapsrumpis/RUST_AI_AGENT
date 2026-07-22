@@ -4,5 +4,4 @@ use askama::Template;
 #[template(path = "index.html")]
 pub struct IndexTemplate {
     pub title: String,
-    pub message: String,
 }

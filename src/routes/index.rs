@@ -1,18 +1,15 @@
-use crate::controlers::index_controler::get_home_message;
+use crate::config::WEB_PAGE_TITLE;
 use crate::views::index_view::IndexTemplate;
 use askama::Template;
 use axum::{Router, response::Html, routing::get};
 
-async fn hello() -> Html<String> {
-    let message: &str = get_home_message().await;
-
+async fn index() -> Html<String> {
     let template = IndexTemplate {
-        title: "Rust Webserver".to_string(),
-        message: message.to_string(),
+        title: WEB_PAGE_TITLE.to_string(),
     };
     Html(template.render().unwrap())
 }
 
 pub fn router() -> Router {
-    Router::new().route("/", get(hello))
+    Router::new().route("/", get(index))
 }
