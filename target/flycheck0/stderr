@@ -1,118 +1,16 @@
-   0.100821300s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\lib.rs", Edition2024) }
-   0.100879600s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\.fingerprint\rust_webserver-c39a419639855829\lib-rust_webserver`
-
-Caused by:
-    The system cannot find the file specified. (os error 2)
-
-Stack backtrace:
-   0: git_odb_object_data
-   1: git_odb_object_data
-   2: git_filter_source_path
-   3: git_filter_source_path
-   4: git_filter_source_path
-   5: git_odb_object_id
-   6: git_odb_object_id
-   7: git_odb_object_id
-   8: git_odb_object_id
-   9: git_odb_object_id
-  10: git_odb_object_id
-  11: <unknown>
-  12: <unknown>
-  13: git_odb_object_id
-  14: git_odb_object_id
-  15: git_odb_object_id
-  16: git_odb_object_data
-  17: git_odb_object_id
-  18: git_midx_writer_new
-  19: git_midx_writer_new
-  20: BaseThreadInitThunk
-  21: RtlUserThreadStart
-   0.127305300s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\lib.rs", Edition2024) }
-   0.127335500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\.fingerprint\rust_webserver-26c116bb770ca165\test-lib-rust_webserver`
-
-Caused by:
-    The system cannot find the file specified. (os error 2)
-
-Stack backtrace:
-   0: git_odb_object_data
-   1: git_odb_object_data
-   2: git_filter_source_path
-   3: git_filter_source_path
-   4: git_filter_source_path
-   5: git_odb_object_id
-   6: git_odb_object_id
-   7: git_odb_object_id
-   8: git_odb_object_id
-   9: git_odb_object_id
-  10: git_odb_object_id
-  11: <unknown>
-  12: <unknown>
-  13: git_odb_object_id
-  14: git_odb_object_id
-  15: git_odb_object_id
-  16: git_odb_object_data
-  17: git_odb_object_id
-  18: git_midx_writer_new
-  19: git_midx_writer_new
-  20: BaseThreadInitThunk
-  21: RtlUserThreadStart
-   0.128045500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: false }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\main.rs", Edition2024) }
-   0.128057200s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\.fingerprint\rust_webserver-828324df04af732c\bin-rust_webserver`
-
-Caused by:
-    The system cannot find the file specified. (os error 2)
-
-Stack backtrace:
-   0: git_odb_object_data
-   1: git_odb_object_data
-   2: git_filter_source_path
-   3: git_filter_source_path
-   4: git_filter_source_path
-   5: git_odb_object_id
-   6: git_odb_object_id
-   7: git_odb_object_id
-   8: git_odb_object_id
-   9: git_odb_object_id
-  10: git_odb_object_id
-  11: <unknown>
-  12: <unknown>
-  13: git_odb_object_id
-  14: git_odb_object_id
-  15: git_odb_object_id
-  16: git_odb_object_data
-  17: git_odb_object_id
-  18: git_midx_writer_new
-  19: git_midx_writer_new
-  20: BaseThreadInitThunk
-  21: RtlUserThreadStart
-   0.128449300s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint error for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: true }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\main.rs", Edition2024) }
-   0.128459100s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\.fingerprint\rust_webserver-90e6aa49ed01a332\test-bin-rust_webserver`
-
-Caused by:
-    The system cannot find the file specified. (os error 2)
-
-Stack backtrace:
-   0: git_odb_object_data
-   1: git_odb_object_data
-   2: git_filter_source_path
-   3: git_filter_source_path
-   4: git_filter_source_path
-   5: git_odb_object_id
-   6: git_odb_object_id
-   7: git_odb_object_id
-   8: git_odb_object_id
-   9: git_odb_object_id
-  10: git_odb_object_id
-  11: <unknown>
-  12: <unknown>
-  13: git_odb_object_id
-  14: git_odb_object_id
-  15: git_odb_object_id
-  16: git_odb_object_data
-  17: git_odb_object_id
-  18: git_midx_writer_new
-  19: git_midx_writer_new
-  20: BaseThreadInitThunk
-  21: RtlUserThreadStart
+   0.118216200s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: stale: changed "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\routes\\ai_request.rs"
+   0.118247600s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:           (vs) "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\target\\debug\\.fingerprint\\rust_webserver-c39a419639855829\\dep-lib-rust_webserver"
+   0.118252900s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 13429464941, nanos: 101644200 } < FileTime { seconds: 13429464961, nanos: 472364400 }
+   0.118440000s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\lib.rs", Edition2024) }
+   0.118464600s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\target\\debug\\.fingerprint\\rust_webserver-c39a419639855829\\dep-lib-rust_webserver", reference_mtime: FileTime { seconds: 13429464941, nanos: 101644200 }, stale: "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\routes\\ai_request.rs", stale_mtime: FileTime { seconds: 13429464961, nanos: 472364400 } }))
+   0.139104800s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: stale: changed "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\routes\\ai_request.rs"
+   0.139124800s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:           (vs) "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\target\\debug\\.fingerprint\\rust_webserver-26c116bb770ca165\\dep-test-lib-rust_webserver"
+   0.139129600s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 13429464941, nanos: 101644200 } < FileTime { seconds: 13429464961, nanos: 472364400 }
+   0.139241600s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("rust_webserver", ["lib"], "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\lib.rs", Edition2024) }
+   0.139259500s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\target\\debug\\.fingerprint\\rust_webserver-26c116bb770ca165\\dep-test-lib-rust_webserver", reference_mtime: FileTime { seconds: 13429464941, nanos: 101644200 }, stale: "C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\routes\\ai_request.rs", stale_mtime: FileTime { seconds: 13429464961, nanos: 472364400 } }))
+   0.140057300s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: false }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\main.rs", Edition2024) }
+   0.140069800s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rust_webserver" })
+   0.140643000s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)/Check { test: true }/TargetInner { name: "rust_webserver", doc: true, ..: with_path("C:\\Users\\krist\\Desktop\\Rust\\RUST_AI_AGENT\\src\\main.rs", Edition2024) }
+   0.140652400s  INFO prepare_target{force=false package_id=rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT) target="rust_webserver"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rust_webserver" })
     Checking rust_webserver v0.1.0 (C:\Users\krist\Desktop\Rust\RUST_AI_AGENT)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s

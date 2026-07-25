@@ -1,5 +1,5 @@
 use crate::config::INDEX_ROUTE;
-use crate::controlers::index::index_page;
+use crate::controlers::index_controler::index_page;
 use axum::{Router, routing::get};
 
 pub fn router() -> Router {
