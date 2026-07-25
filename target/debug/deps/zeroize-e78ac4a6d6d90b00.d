@@ -1,0 +1,11 @@
+C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\deps\zeroize-e78ac4a6d6d90b00.d: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\deps\libzeroize-e78ac4a6d6d90b00.rlib: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\Users\krist\Desktop\Rust\RUST_AI_AGENT\target\debug\deps\libzeroize-e78ac4a6d6d90b00.rmeta: C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs:
+C:\Users\krist\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md:
